@@ -17,6 +17,8 @@ functions:
       - name: level
         type: varchar
         optional: true
+        description: >
+          What the areas of the warnings are: municipality, district, coast or lake. Without it, district.
 
   - name: dwd_pollen
     kind: table
