@@ -3,7 +3,7 @@ title: "DWD: German Weather Warnings"
 description: >
   The weather warnings of the Deutscher Wetterdienst with their areas, and its forecasts of pollen and of the effects
   of the weather on health.
-version: 0.0.3
+version: 0.0.4
 logo:
   light_theme: logo/light.svg
   dark_theme: logo/dark.svg
