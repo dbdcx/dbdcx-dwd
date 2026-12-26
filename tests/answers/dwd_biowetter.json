@@ -1,0 +1,113 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       11.4192,
+       51.7238
+      ],
+      [
+       11.4014,
+       51.7301
+      ],
+      [
+       11.3923,
+       51.7175
+      ],
+      [
+       11.4192,
+       51.7238
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "SENDER": "ZMMF",
+    "SENT": "2026-12-25T09:58:01Z",
+    "STATUS": "ACTUAL",
+    "MSGTYPE": "Alert",
+    "LANGUAGE": "de-DE",
+    "CATEGORY": "Met",
+    "EVENT": "Gefahrenindex-Wetterfühligkeit",
+    "EC_II": 3,
+    "EC_AREA_COLOR": "55 186 41",
+    "EFFECTIVE": "2026-12-25T00:00:00Z",
+    "EXPIRES": "2026-12-26T00:00:00Z",
+    "SENDERNAME": "DWD / Nationales Warnzentrum Offenbach",
+    "HEADLINE": "Gefahrenindex-Wetterfühligkeit",
+    "FORECAST_DATE": "2026-12-26T00:00:00Z",
+    "CONTACT": " Deutscher Wetterdienst",
+    "PARAMETER_NAME": "Herz- und Kreislaufgeschehen (hypotone Form)",
+    "PARAMETER_VALUE": "kein Einfluss",
+    "CELL_ID": 6,
+    "SYSTEM_DATE": "2026-12-25T09:58:02Z",
+    "EC_LICENSE": "Geobasisdaten: Copyright Bundesamt für Kartographie und Geodäsie, Frankfurt am Main",
+    "BIOWETTERINT": 1,
+    "FORECAST_TIME": 0,
+    "GF": 6,
+    "GEN": "Südliches Sachsen-Anhalt, Thüringen, Sachsen",
+    "DES": "Biowettergebiete"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        8.6867,
+        49.6193
+       ],
+       [
+        8.6797,
+        49.6222
+       ],
+       [
+        8.6751,
+        49.6209
+       ],
+       [
+        8.6867,
+        49.6193
+       ]
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "SENDER": "ZMMF",
+    "SENT": "2026-12-25T09:58:01Z",
+    "STATUS": "ACTUAL",
+    "MSGTYPE": "Alert",
+    "LANGUAGE": "de-DE",
+    "CATEGORY": "Met",
+    "EVENT": "Gefahrenindex-Wetterfühligkeit",
+    "EC_II": 3,
+    "EC_AREA_COLOR": "55 186 41",
+    "EFFECTIVE": "2026-12-25T00:00:00Z",
+    "EXPIRES": "2026-12-26T00:00:00Z",
+    "SENDERNAME": "DWD / Nationales Warnzentrum Offenbach",
+    "HEADLINE": "Gefahrenindex-Wetterfühligkeit",
+    "FORECAST_DATE": "2026-12-26T00:00:00Z",
+    "CONTACT": " Deutscher Wetterdienst",
+    "PARAMETER_NAME": "Herz- und Kreislaufgeschehen (hypotone Form)",
+    "PARAMETER_VALUE": "kein Einfluss",
+    "CELL_ID": 7,
+    "SYSTEM_DATE": "2026-12-25T09:58:02Z",
+    "EC_LICENSE": "Geobasisdaten: Copyright Bundesamt für Kartographie und Geodäsie, Frankfurt am Main",
+    "BIOWETTERINT": 1,
+    "FORECAST_TIME": 0,
+    "GF": 7,
+    "GEN": "Hessen, Rheinland-Pfalz, Saarland",
+    "DES": "Biowettergebiete"
+   }
+  }
+ ]
+}

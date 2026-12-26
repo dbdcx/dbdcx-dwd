@@ -1,0 +1,81 @@
+name: dwd
+title: "DWD: German Weather Warnings"
+description: >
+  The weather warnings of the Deutscher Wetterdienst with their areas, and its forecasts of pollen and of the effects
+  of the weather on health.
+version: 0.0.1
+logo:
+  light_theme: logo/light.svg
+  dark_theme: logo/dark.svg
+  monochrome: logo/monochrome.svg
+
+functions:
+  - name: dwd_warnings
+    kind: table
+    description: "Current weather warnings and their areas."
+    parameters:
+      - name: level
+        type: varchar
+        optional: true
+
+  - name: dwd_pollen
+    kind: table
+    description: "Forecast of the pollen in the air by region, plant and day."
+    parameters: []
+
+  - name: dwd_pollen_regions
+    kind: table
+    description: "Areas of the regions of the pollen forecast."
+    parameters: []
+
+  - name: dwd_biowetter
+    kind: table
+    description: "Forecast of the effects of the weather on health by region."
+    parameters: []
+
+  - name: dwd_biowetter_regions
+    kind: table
+    description: "Areas of the regions of the health forecast."
+    parameters: []
+
+examples:
+  - title: "Current weather warnings and their areas"
+    description: The first 10 rows.
+    function: dwd_warnings
+    statements:
+      - |
+        SELECT *
+        FROM dwd_warnings()
+        LIMIT 10
+  - title: "Forecast of the pollen in the air by region, plant and day"
+    description: The first 10 rows.
+    function: dwd_pollen
+    statements:
+      - |
+        SELECT *
+        FROM dwd_pollen()
+        LIMIT 10
+  - title: "Areas of the regions of the pollen forecast"
+    description: The first 10 rows.
+    function: dwd_pollen_regions
+    statements:
+      - |
+        SELECT *
+        FROM dwd_pollen_regions()
+        LIMIT 10
+  - title: "Forecast of the effects of the weather on health by region"
+    description: The first 10 rows.
+    function: dwd_biowetter
+    statements:
+      - |
+        SELECT *
+        FROM dwd_biowetter()
+        LIMIT 10
+  - title: "Areas of the regions of the health forecast"
+    description: The first 10 rows.
+    function: dwd_biowetter_regions
+    statements:
+      - |
+        SELECT *
+        FROM dwd_biowetter_regions()
+        LIMIT 10

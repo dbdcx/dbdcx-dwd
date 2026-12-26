@@ -1,0 +1,71 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        9.2022,
+        47.7045
+       ],
+       [
+        9.2022,
+        47.7048
+       ],
+       [
+        9.2018,
+        47.7057
+       ],
+       [
+        9.2022,
+        47.7045
+       ]
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "GF": 8,
+    "GEN": "Baden",
+    "DES": "Biowettergebiete"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        11.811,
+        49.9518
+       ],
+       [
+        11.8104,
+        49.9529
+       ],
+       [
+        11.8084,
+        49.954
+       ],
+       [
+        11.811,
+        49.9518
+       ]
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "GF": 10,
+    "GEN": "Niederbayern, Oberpfalz, östliches Oberfranken",
+    "DES": "Biowettergebiete"
+   }
+  }
+ ]
+}

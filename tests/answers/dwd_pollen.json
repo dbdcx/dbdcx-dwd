@@ -1,0 +1,111 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       13.0842,
+       48.2778
+      ],
+      [
+       13.0852,
+       48.2781
+      ],
+      [
+       13.087,
+       48.2784
+      ],
+      [
+       13.0842,
+       48.2778
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "SENDER": "ZMMF",
+    "SENT": "2026-12-26Z",
+    "STATUS": "ACTUAL",
+    "MSGTYPE": "Alert",
+    "LANGUAGE": "de-DE",
+    "CATEGORY": "Met",
+    "EVENT": "Pollenflug-Gefahrenindex",
+    "EC_II": 6,
+    "EC_AREA_COLOR": "255 255 255",
+    "EFFECTIVE": "2026-12-26Z",
+    "EXPIRES": "2026-12-27Z",
+    "SENDERNAME": "DWD / Nationales Warnzentrum Offenbach",
+    "HEADLINE": "Pollenflug-Gefahrenindex",
+    "FORECAST_DATE": "2026-12-27T00:00:00Z",
+    "CONTACT": " Deutscher Wetterdienst",
+    "PARAMETER_NAME": "Beifuß",
+    "PARAMETER_VALUE": "keine",
+    "CELL_ID": 122,
+    "SYSTEM_DATE": "2026-12-26T09:58:03Z",
+    "EC_LICENSE": "Geobasisdaten: Copyright Bundesamt für Kartographie und Geodäsie, Frankfurt am Main",
+    "POLLENINT": 0,
+    "REMARKS": " ",
+    "GF": 122,
+    "GEN": "Donauniederungen",
+    "DES": "Pollenfluggebiet"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       13.0842,
+       48.2778
+      ],
+      [
+       13.0852,
+       48.2781
+      ],
+      [
+       13.087,
+       48.2784
+      ],
+      [
+       13.0842,
+       48.2778
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "SENDER": "ZMMF",
+    "SENT": "2026-12-26Z",
+    "STATUS": "ACTUAL",
+    "MSGTYPE": "Alert",
+    "LANGUAGE": "de-DE",
+    "CATEGORY": "Met",
+    "EVENT": "Pollenflug-Gefahrenindex",
+    "EC_II": 6,
+    "EC_AREA_COLOR": "255 255 255",
+    "EFFECTIVE": "2026-12-26Z",
+    "EXPIRES": "2026-12-27Z",
+    "SENDERNAME": "DWD / Nationales Warnzentrum Offenbach",
+    "HEADLINE": "Pollenflug-Gefahrenindex",
+    "FORECAST_DATE": "2026-12-28T00:00:00Z",
+    "CONTACT": " Deutscher Wetterdienst",
+    "PARAMETER_NAME": "Beifuß",
+    "PARAMETER_VALUE": "keine",
+    "CELL_ID": 122,
+    "SYSTEM_DATE": "2026-12-26T09:58:03Z",
+    "EC_LICENSE": "Geobasisdaten: Copyright Bundesamt für Kartographie und Geodäsie, Frankfurt am Main",
+    "POLLENINT": 0,
+    "REMARKS": " ",
+    "GF": 122,
+    "GEN": "Donauniederungen",
+    "DES": "Pollenfluggebiet"
+   }
+  }
+ ]
+}

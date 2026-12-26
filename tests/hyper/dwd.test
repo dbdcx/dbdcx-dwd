@@ -1,0 +1,25 @@
+# Hyper knows the columns of every function. No row is asked for, so no request is sent
+query N
+SELECT count(*) FROM (SELECT * FROM dwd_warnings() LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM dwd_pollen() LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM dwd_pollen_regions() LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM dwd_biowetter() LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM dwd_biowetter_regions() LIMIT 0)
+----
+0

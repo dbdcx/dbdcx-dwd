@@ -1,0 +1,137 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        8.8813,
+        54.8964
+       ],
+       [
+        8.8651,
+        54.879
+       ],
+       [
+        8.8494,
+        54.888
+       ],
+       [
+        8.8813,
+        54.8964
+       ]
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "AREADESC": "Süderlügum",
+    "NAME": "Gemeinde Süderlügum",
+    "WARNCELLID": 801054131,
+    "IDENTIFIER": "2.49.0.0.276.0.DWD.PVW.1798260060000.cd0e24c0-a4bb-4438-a95e-b11fad808f3c.DEU",
+    "SENDER": "opendata@dwd.de",
+    "SENT": "2026-12-26T04:41:00Z",
+    "STATUS": "Actual",
+    "MSGTYPE": "Alert",
+    "SOURCE": "PVW",
+    "SCOPE": "Public",
+    "CODE": "id:2.49.0.0.276.0.DWD.PVW.1798260060000.cd0e24c0-a4bb-4438-a95e-b11fad808f3c",
+    "LANGUAGE": "de-DE",
+    "CATEGORY": "Met",
+    "EVENT": "WINDBÖEN",
+    "RESPONSETYPE": "Prepare",
+    "URGENCY": "Immediate",
+    "SEVERITY": "Minor",
+    "CERTAINTY": "Likely",
+    "EC_PROFILE": "2.1.14",
+    "EC_LICENSE": "© GeoBasis-DE / BKG 2021 (Daten modifiziert)",
+    "EC_II": "51",
+    "EC_GROUP": "WIND",
+    "EC_AREA_COLOR": "255 235 59",
+    "EFFECTIVE": "2026-12-26T04:41:00Z",
+    "ONSET": "2026-12-26T10:00:00Z",
+    "EXPIRES": "2026-12-26T17:00:00Z",
+    "SENDERNAME": "Deutscher Wetterdienst",
+    "HEADLINE": "Amtliche WARNUNG vor WINDBÖEN",
+    "DESCRIPTION": "Es treten Windböen mit Geschwindigkeiten bis 55 km/h (15 m/s, 30 kn, Bft 7) aus südwestlicher Richtung auf. In exponierten Lagen muss mit Sturmböen bis 65 km/h (18 m/s, 35 kn, Bft 8) gerechnet werden.",
+    "INSTRUCTION": "Hinweis auf: umherfliegende leichte Gegenstände. \nHandlungsempfehlungen: \nlose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen",
+    "WEB": "https://dwd.de/warnungen",
+    "CONTACT": "Deutscher Wetterdienst",
+    "PARAMETERNAME": "wind direction;gusts;exposed gusts",
+    "PARAMETERVALUE": "south-west;<55 [km/h];<65 [km/h]",
+    "ALTITUDE": 0,
+    "CEILING": 9842.5197
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        9.0234,
+        54.8148
+       ],
+       [
+        8.9807,
+        54.7928
+       ],
+       [
+        8.9791,
+        54.786
+       ],
+       [
+        9.0234,
+        54.8148
+       ]
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "AREADESC": "Achtrup",
+    "NAME": "Gemeinde Achtrup",
+    "WARNCELLID": 801054001,
+    "IDENTIFIER": "2.49.0.0.276.0.DWD.PVW.1798260060000.cd0e24c0-a4bb-4438-a95e-b11fad808f3c.DEU",
+    "SENDER": "opendata@dwd.de",
+    "SENT": "2026-12-26T04:41:00Z",
+    "STATUS": "Actual",
+    "MSGTYPE": "Alert",
+    "SOURCE": "PVW",
+    "SCOPE": "Public",
+    "CODE": "id:2.49.0.0.276.0.DWD.PVW.1798260060000.cd0e24c0-a4bb-4438-a95e-b11fad808f3c",
+    "LANGUAGE": "de-DE",
+    "CATEGORY": "Met",
+    "EVENT": "WINDBÖEN",
+    "RESPONSETYPE": "Prepare",
+    "URGENCY": "Immediate",
+    "SEVERITY": "Minor",
+    "CERTAINTY": "Likely",
+    "EC_PROFILE": "2.1.14",
+    "EC_LICENSE": "© GeoBasis-DE / BKG 2021 (Daten modifiziert)",
+    "EC_II": "51",
+    "EC_GROUP": "WIND",
+    "EC_AREA_COLOR": "255 235 59",
+    "EFFECTIVE": "2026-12-26T04:41:00Z",
+    "ONSET": "2026-12-26T10:00:00Z",
+    "EXPIRES": "2026-12-26T17:00:00Z",
+    "SENDERNAME": "Deutscher Wetterdienst",
+    "HEADLINE": "Amtliche WARNUNG vor WINDBÖEN",
+    "DESCRIPTION": "Es treten Windböen mit Geschwindigkeiten bis 55 km/h (15 m/s, 30 kn, Bft 7) aus südwestlicher Richtung auf. In exponierten Lagen muss mit Sturmböen bis 65 km/h (18 m/s, 35 kn, Bft 8) gerechnet werden.",
+    "INSTRUCTION": "Hinweis auf: umherfliegende leichte Gegenstände. \nHandlungsempfehlungen: \nlose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen",
+    "WEB": "https://dwd.de/warnungen",
+    "CONTACT": "Deutscher Wetterdienst",
+    "PARAMETERNAME": "wind direction;gusts;exposed gusts",
+    "PARAMETERVALUE": "south-west;<55 [km/h];<65 [km/h]",
+    "ALTITUDE": 0,
+    "CEILING": 9842.5197
+   }
+  }
+ ]
+}
